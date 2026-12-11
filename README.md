@@ -19,32 +19,37 @@ It provides an interactive interface to:
 ## 📸 Screenshots
 
 ### 1. Dashboard Home
-![CrediWise Home](screenshots/home.png)
+<img width="945" height="862" alt="Screenshot 2026-12-10 175434" src="https://github.com/user-attachments/assets/c75e84aa-009c-4d1c-9b54-a710b81a033c" />
+
 
 ### 2. Model Comparison
 Compare Logistic Regression, Random Forest, and Decision Tree using classification metrics.
 
-![Model Comparison](screenshots/model-comparison.png)
+<img width="537" height="707" alt="Screenshot 2026-12-10 175631" src="https://github.com/user-attachments/assets/accd37d7-8dfa-479a-a7f3-2e458137dbc4" />
 
 ### 3. Applicant Prediction
 Enter applicant information and explore the model's predicted creditworthiness probability.
 
-![Applicant Prediction](screenshots/applicant-prediction.png)
+<img width="1495" height="562" alt="Screenshot 2026-12-10 175758" src="https://github.com/user-attachments/assets/23289219-1545-4133-ba0f-b408d4fe764b" />
+
 
 ### 4. Model Explainability
 Explore permutation feature importance to understand which features influence model performance.
 
-![Explainability](screenshots/explainability.png)
+<img width="935" height="848" alt="Screenshot 2026-12-10 180250" src="https://github.com/user-attachments/assets/3367f6b2-e551-4997-b30a-c07292e8dc12" />
+
 
 ### 5. Fairness Audit
 Examine selection rates and true positive rates across selected demographic groups.
 
-![Fairness Audit](screenshots/fairness-audit.png)
+<img width="1271" height="752" alt="Screenshot 2026-12-10 180555" src="https://github.com/user-attachments/assets/1b4d5a32-9991-4abe-a898-abd5760d07a2" />
+
 
 ### 6. Data Quality
 Inspect dataset characteristics, missing values, duplicates, and target distribution.
 
-![Data Quality](screenshots/data-quality.png)
+<img width="916" height="827" alt="Screenshot 2026-12-10 180312" src="https://github.com/user-attachments/assets/103f4492-e489-46aa-82a5-d94e57954717" />
+
 
 ## ✨ Features
 
