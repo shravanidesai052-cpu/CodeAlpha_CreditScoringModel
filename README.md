@@ -179,7 +179,7 @@ Feature importance does not establish causation, and fairness metrics do not cer
 
 ## 👩‍💻 Author
 
-**Your Name**
+**Shravani Desai**
 
 Third-Year Computer Science Engineering (AIML) Student
 
